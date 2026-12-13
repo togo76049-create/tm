@@ -1,0 +1,38 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 10px;
+}
+
+h1 {
+  color: purple;
+}
+
+img {
+  max-width: 300px;
+  height: auto;
+}
+
+.boite {
+  background-color: white;
+  padding: 20px;
+  margin: 20px 0;
+}
+.galerie {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+h3 {
+  font-size: 20px;
+  margin-bottom: 5px;
+}
+.commande {
+  display: inline-block;
+  background-color: purple;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+}
