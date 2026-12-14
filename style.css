@@ -36,3 +36,14 @@ h3 {
   text-decoration: none;
   font-weight: bold;
 }
+.produit img {
+  display: block;
+  margin-bottom: 10px;
+}
+.produit img {
+  display: block;
+  margin-bottom: 10px;
+}
+html {
+  scroll-behavior: smooth;
+}
